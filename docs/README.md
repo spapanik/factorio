@@ -87,7 +87,7 @@ user = UserFactory.build()
 [licence_url]: https://factorio.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/factorio/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/factorio
-[readthedocs_badge]: https://readthedocs.org/projects/factorio/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/factorio/badge/?version=latest
 [readthedocs_url]: https://factorio.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/factorio
 [pypi_url]: https://pypi.org/project/factorio
