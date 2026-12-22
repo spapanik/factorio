@@ -2,10 +2,10 @@
 
 [![build][build_badge]][build_url]
 [![lint][lint_badge]][lint_url]
-[![tests][tests_badge]][tests_url]
+[![test][test_badge]][test_url]
+[![docs][docs_badge]][docs_url]
 [![license][licence_badge]][licence_url]
 [![codecov][codecov_badge]][codecov_url]
-[![readthedocs][readthedocs_badge]][readthedocs_url]
 [![pypi][pypi_badge]][pypi_url]
 [![downloads][pepy_badge]][pepy_url]
 [![build automation: yam][yam_badge]][yam_url]
@@ -72,7 +72,7 @@ user = UserFactory.build()
 
 ## Links
 
-- [Full Documentation](https://factorio.readthedocs.io/en/stable/)
+- [Full Documentation](https://spapanik.github.io/factorio/)
 - [Changelog](CHANGELOG.md)
 - [GitHub Repository](https://github.com/spapanik/factorio)
 - [PyPI Package](https://pypi.org/project/factorio)
@@ -81,14 +81,14 @@ user = UserFactory.build()
 [build_url]: https://github.com/spapanik/factorio/actions/workflows/build.yml
 [lint_badge]: https://github.com/spapanik/factorio/actions/workflows/lint.yml/badge.svg
 [lint_url]: https://github.com/spapanik/factorio/actions/workflows/lint.yml
-[tests_badge]: https://github.com/spapanik/factorio/actions/workflows/tests.yml/badge.svg
-[tests_url]: https://github.com/spapanik/factorio/actions/workflows/tests.yml
+[test_badge]: https://github.com/spapanik/factorio/actions/workflows/test.yml/badge.svg
+[test_url]: https://github.com/spapanik/factorio/actions/workflows/test.yml
+[docs_badge]: https://github.com/spapanik/factorio/actions/workflows/pages.yml/badge.svg
+[docs_url]: https://github.com/spapanik/factorio/actions/workflows/pages.yml
 [licence_badge]: https://img.shields.io/pypi/l/factorio
-[licence_url]: https://factorio.readthedocs.io/en/stable/LICENSE/
+[licence_url]: https://spapanik.github.io/factorio/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/factorio/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/factorio
-[readthedocs_badge]: https://app.readthedocs.org/projects/factorio/badge/?version=latest
-[readthedocs_url]: https://factorio.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/factorio
 [pypi_url]: https://pypi.org/project/factorio
 [pepy_badge]: https://pepy.tech/badge/factorio
@@ -97,7 +97,7 @@ user = UserFactory.build()
 [yam_url]: https://github.com/spapanik/yamk
 [ruff_badge]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v1.json
 [ruff_url]: https://github.com/charliermarsh/ruff
-[Documentation]: https://factorio.readthedocs.io/en/stable/
-[Changelog]: https://factorio.readthedocs.io/en/stable/CHANGELOG/
+[Documentation]: https://spapanik.github.io/factorio/
+[Changelog]: https://spapanik.github.io/factorio/CHANGELOG/
 [factory_boy]: https://github.com/FactoryBoy/factory_boy
 [faker]: https://github.com/joke2k/faker
